@@ -1,4 +1,4 @@
-# Personal Finance Tracker 💰
+# Personal Finance Tracker 
 
 A simple yet powerful CLI-based personal finance tracker to help you manage your income, expenses, and savings.
 
